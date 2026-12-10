@@ -2,6 +2,7 @@ import { ContactShadows, Environment, Lightformer } from '@react-three/drei'
 import { Canvas, useFrame, useThree } from '@react-three/fiber'
 import { Component, Suspense, useMemo, useRef, type ReactNode } from 'react'
 import * as THREE from 'three'
+import { assetUrl } from '../config/assetManifest'
 import { hotspots } from '../config/content'
 import { scenes } from '../config/scenes'
 import { scrollState, usePresentationStore } from '../store/presentationStore'
@@ -215,7 +216,7 @@ function SceneOverlays() {
 function StaticFallback() {
   return (
     <div className="webgl-fallback">
-      <img src="/assets/concepts/Traditional_Kabuto_Concept_Assembly.png" alt="Concept CAD of the kabuto (3D view unavailable)" />
+      <img src={assetUrl('assets/concepts/Traditional_Kabuto_Concept_Assembly.png')} alt="Concept CAD of the kabuto (3D view unavailable)" />
       <p>3D view unavailable on this device — all slide content remains readable.</p>
     </div>
   )
