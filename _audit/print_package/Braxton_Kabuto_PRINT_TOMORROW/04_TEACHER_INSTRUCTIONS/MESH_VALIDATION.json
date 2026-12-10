@@ -1,0 +1,74 @@
+{
+  "crown_tile": {
+    "qty_requested": 8,
+    "dimensions_mm": [
+      35.0,
+      44.0,
+      2.4
+    ],
+    "watertight": true,
+    "winding_consistent": true,
+    "bodies": 1,
+    "triangles": 1628
+  },
+  "crown_ridge": {
+    "qty_requested": 4,
+    "dimensions_mm": [
+      19.0,
+      88.0,
+      2.4
+    ],
+    "watertight": true,
+    "winding_consistent": true,
+    "bodies": 1,
+    "triangles": 1304
+  },
+  "crescent": {
+    "qty_requested": 1,
+    "dimensions_mm": [
+      96.0,
+      78.0,
+      3.6
+    ],
+    "watertight": true,
+    "winding_consistent": true,
+    "bodies": 1,
+    "triangles": 1056
+  },
+  "emblem": {
+    "qty_requested": 1,
+    "dimensions_mm": [
+      48.0,
+      48.0,
+      4.3
+    ],
+    "watertight": true,
+    "winding_consistent": true,
+    "bodies": 1,
+    "triangles": 1660
+  },
+  "side_flare": {
+    "qty_requested": 2,
+    "dimensions_mm": [
+      80.0,
+      40.0,
+      2.6
+    ],
+    "watertight": true,
+    "winding_consistent": true,
+    "bodies": 1,
+    "triangles": 684
+  },
+  "neck_lame": {
+    "qty_requested": 12,
+    "dimensions_mm": [
+      92.0,
+      39.0,
+      2.4
+    ],
+    "watertight": true,
+    "winding_consistent": true,
+    "bodies": 1,
+    "triangles": 996
+  }
+}

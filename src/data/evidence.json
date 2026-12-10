@@ -1,0 +1,57 @@
+{
+  "timeline": [
+    {
+      "id": "bowl",
+      "title": "Bowl chosen and measured",
+      "status": "estimated",
+      "body": "Stainless bowl measured by tape: ≈222 mm rim, ≈114–127 mm tall.",
+      "figures": []
+    },
+    {
+      "id": "concepts",
+      "title": "CAD concept iterations",
+      "status": "designed",
+      "body": "Rigid printed shells were rejected (fit unverifiable); moved to small flat ornaments on the real bowl.",
+      "figures": [
+        "conceptEarly",
+        "conceptTraditional",
+        "conceptOverlay",
+        "conceptRigid"
+      ]
+    },
+    {
+      "id": "prints",
+      "title": "Six STLs printed in red — one each",
+      "status": "observed",
+      "body": "Original OpenSCAD set v4. The sheet proposed more copies; one of each was printed.",
+      "figures": [
+        "allParts"
+      ]
+    },
+    {
+      "id": "wrap",
+      "title": "Red wrap and cardboard stripes applied",
+      "status": "observed",
+      "body": "Reported by the student. Photo of the current build still needed.",
+      "figures": []
+    },
+    {
+      "id": "neck",
+      "title": "Foam / cardboard neck guard",
+      "status": "planned",
+      "body": "Black EVA, gold edging, cord lacing — not yet fabricated.",
+      "figures": []
+    },
+    {
+      "id": "demo",
+      "title": "Teacher-approved demonstration",
+      "status": "pending-test",
+      "body": "No observations yet.",
+      "figures": []
+    }
+  ],
+  "notes": [
+    "The 3D model is not a dimensionally validated scan.",
+    "Adapted to an approximate measured envelope; fit not yet verified."
+  ]
+}

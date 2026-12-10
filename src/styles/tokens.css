@@ -1,0 +1,39 @@
+:root {
+  /* Stage: near-black with a warm brown undertone, not pure UI charcoal */
+  --ink: #0c0a08;
+  --ink-1: #14110e;
+  --ink-2: #1c1814;
+  --ink-3: #2a241e;
+  --red: #9e2f28;
+  --red-hi: #c0453a;
+  --crimson: #6a221c;
+  --gold: #b8944e;
+  --champagne: #d9c9a8;
+  --cyan: #6f95a4;
+  --green: #7f9d78;
+  --text: #efe6d4;
+  --text-2: #c2b7a4;
+  --muted: #8f8678;
+  --line: rgba(239, 230, 212, 0.11);
+  --line-2: rgba(239, 230, 212, 0.2);
+  --wash: rgba(239, 230, 212, 0.045);
+  --wash-2: rgba(239, 230, 212, 0.09);
+
+  /* Object label: slightly yellower stock, less “perfect cream app card” */
+  --paper: #e7dcc6;
+  --paper-ink: #1a1612;
+  --paper-ink-2: #463f35;
+  --paper-muted: #6a6052;
+  --paper-line: rgba(26, 22, 18, 0.18);
+  --paper-edge: #c9b896;
+
+  --f-display: 'Fraunces Variable', 'Iowan Old Style', Georgia, serif;
+  --f-body: 'Source Sans 3 Variable', 'Avenir Next', 'Segoe UI', system-ui, sans-serif;
+  --f-mono: 'IBM Plex Mono', ui-monospace, 'SF Mono', monospace;
+  --f-jp: 'Shippori Mincho', 'Hiragino Mincho ProN', serif;
+
+  --pad-x: clamp(20px, 5vw, 84px);
+  --top: 68px;
+  --bottom: 58px;
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+}

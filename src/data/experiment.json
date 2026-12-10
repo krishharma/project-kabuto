@@ -1,0 +1,24 @@
+{
+  "status": "pending",
+  "date": null,
+  "location": null,
+  "testObject": null,
+  "teacherApprovedMethod": null,
+  "instructorApprovalStatement": null,
+  "fixtureDescription": null,
+  "comparisonMethod": null,
+  "decorativePiecesPresent": null,
+  "observations": [],
+  "measurements": [],
+  "media": [],
+  "limitations": [
+    "No teacher-approved demonstration has been recorded yet.",
+    "Force-time, contact duration, and deformation data are unavailable.",
+    "Do not invent outcomes from photographs alone."
+  ],
+  "safetyNotes": [
+    "No testing on a person's head.",
+    "Teacher approves setup and personally handles the impact.",
+    "Request defined conditions, secured fixture, barriers, and safe supervision — not an uncontrolled full-force strike."
+  ]
+}

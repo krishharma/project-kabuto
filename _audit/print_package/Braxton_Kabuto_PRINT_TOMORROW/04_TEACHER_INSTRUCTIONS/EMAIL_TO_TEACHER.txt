@@ -1,0 +1,11 @@
+Subject: Samurai Helmet — 3D Printing Request (Decorative Parts Only)
+
+Hello,
+
+For my AP Physics C project, I made six original STL designs for a samurai-inspired decorative helmet. The ZIP contains the six STL files in 01_PRINT_NOW_STL, CAD source, screenshots, and instructions.
+
+Could you please open the six STL files in the school slicer and confirm that each prints correctly? I would like to start with one sample of each model in PLA, printed flat, at 100% scale in millimeters. If those work, I will confirm how many copies to make after fitting a fabric sleeve to my metal bowl.
+
+Unlike my earlier files, I am not requesting a rigid 3D-printed bowl cover. Instead, the separate decorative plaques have attachment holes and will be tied to a removable cloth sleeve. Nothing printed is intended as impact protection; the items would be removed during impact testing.
+
+Please let me know if the slicer reports an issue with any model, holes, or small details. Thank you!

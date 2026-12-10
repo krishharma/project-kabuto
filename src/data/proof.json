@@ -1,0 +1,80 @@
+{
+  "source": {
+    "file": "Braxton_Kabuto_Decorative_Set_v4.scad",
+    "lines": 22
+  },
+  "stl": [
+    {
+      "file": "crescent.stl",
+      "triangles": 1056,
+      "bytes": 172595,
+      "sha256": "204ce126fda17256e29bbd01d1b47cac441a5bae1378ffa9dcde7af503b579c0",
+      "watertight": true,
+      "dimsMm": [
+        96,
+        78,
+        3.6
+      ]
+    },
+    {
+      "file": "emblem.stl",
+      "triangles": 1660,
+      "bytes": 267927,
+      "sha256": "b494a93cd3b1e5dfdd5ee348362ba09ace3d9dfe5b961c9a07e0dddff6654bfe",
+      "watertight": true,
+      "dimsMm": [
+        48,
+        48,
+        4.3
+      ]
+    },
+    {
+      "file": "crown_ridge.stl",
+      "triangles": 1304,
+      "bytes": 210615,
+      "sha256": "f0f002ee9073613e3f704c21c7cdd084377ded08dd38e532a137236fc092b908",
+      "watertight": true,
+      "dimsMm": [
+        19,
+        88,
+        2.4
+      ]
+    },
+    {
+      "file": "crown_tile.stl",
+      "triangles": 1628,
+      "bytes": 262743,
+      "sha256": "866b44492ff1f8e41849a94b997ce6e217e46d575325416a3b84ade2198cbf60",
+      "watertight": true,
+      "dimsMm": [
+        35,
+        44,
+        2.4
+      ]
+    },
+    {
+      "file": "side_flare.stl",
+      "triangles": 684,
+      "bytes": 106494,
+      "sha256": "0f57af3e98975555f60506d102ec04dc1200c1a4b452f6385b9243007d6df099",
+      "watertight": true,
+      "dimsMm": [
+        80,
+        40,
+        2.6
+      ]
+    },
+    {
+      "file": "neck_lame.stl",
+      "triangles": 996,
+      "bytes": 160345,
+      "sha256": "b8b0bfb154a8626e4011b6e98a998b300ff36c4d84fda64d0720b209bdc4a960",
+      "watertight": true,
+      "dimsMm": [
+        92,
+        39,
+        2.4
+      ]
+    }
+  ]
+}
