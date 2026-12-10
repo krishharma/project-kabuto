@@ -29,7 +29,7 @@ export function UncertaintyLab() {
           <b>Mass and agility.</b> Added mass and a higher center of mass change how the head turns, but I never weighed the build or estimated its moment of inertia.
         </li>
         <li>
-          <b>Interfaces.</b> Glue, wrap-to-steel, and print-to-bowl bonds have no shear or peel data — any of them could fail before the shell does.
+          <b>Interfaces.</b> Glue, wrap-to-steel, and print-to-bowl bonds have no shear or peel data, so any of them could fail before the shell does.
         </li>
       </ul>
     </Slide>
